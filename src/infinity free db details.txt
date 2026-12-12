@@ -1,0 +1,5 @@
+// Database connection settings (InfinityFree)
+$host     = 'sql306.infinityfree.com';
+$user     = 'if0_42335533';
+$password = 'lUhOf8wRgJNUi8';
+$database = 'if0_42335533_ghweb';
